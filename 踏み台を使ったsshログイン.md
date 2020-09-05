@@ -5,7 +5,7 @@ ssh-add <path-to-privkey>
 ssh -J gce@34.85.46.94 gce@35.221.110.242 # 第1引数が踏み台
 ```
 
-# VSCode Remoteで使うなら`.ssh/config`にこれを追記
+# VSCode Remoteで使うなら`~/.ssh/config`にこれを追記
 ```
 Host isucon-bastion
    HostName <ip-humidai>
