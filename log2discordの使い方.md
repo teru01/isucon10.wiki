@@ -1,11 +1,12 @@
 # 使いかた(バイナリを使う場合)
-`chmod +x log2discord`  
-`mkdir log`  
-`./log2discord`  
+.  
+|- log2discord  
+|- log  
+   
 logディレクトリにファイルが追加された場合、勝手にdiscordのログチャンネルにログが投げられる。  
-**log2discordとlogディレクトリは同じディレクトリ内に存在させる**こと(ないと起動不可)  
+**log2discordとlogディレクトリは同じディレクトリ内に存在させる**こと。(ないと起動不可)  
 
 
 # 使い方(スクリプト)
 `go run main.go`
-使い方は同上
+使い方はlog2discordをmain.goに読み替えるだけで同上
