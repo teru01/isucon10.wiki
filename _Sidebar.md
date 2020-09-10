@@ -1,1 +1,0 @@
-log2discordの使い方
